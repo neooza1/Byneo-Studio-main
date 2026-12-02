@@ -578,3 +578,12 @@ body:not(.work-page) .mobile-nav {
 .bc-card-visual img.fit-cover { object-position: center 30%; }
 .bc-card-visual img.bc-card-img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bc-card-visual { aspect-ratio: 1.9 / 1; }
+
+/* Maplankeng Flava (event promo) */
+.case-study-maplankeng { border-top: 1px solid rgba(241, 238, 229, 0.1); }
+.case-study-maplankeng .case-study-heading h2 span { color: #f7931e; }
+.bc-grid.mp-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) {
+  .bc-grid.mp-grid { grid-template-columns: 1fr 1fr; }
+  .bc-grid.mp-grid figure:last-child { grid-column: 1 / -1; width: 50%; justify-self: center; }
+}
